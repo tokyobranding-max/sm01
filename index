@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>会社四季報 業界地図 2026 × Smartbooks 特別リリースサイト</title>
+    <style>
+        /* トンマナ設定：書籍の青・黄・赤をベースに */
+        :root {
+            --shiki-blue: #005599;
+            --shiki-yellow: #fff200;
+            --shiki-red: #e60012;
+            --shiki-white: #ffffff;
+            --text-dark: #333333;
+        }
+
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* ヘッダー・メインビジュアル */
+        header {
+            background: linear-gradient(135deg, var(--shiki-blue) 0%, #003366 100%);
+            color: var(--shiki-white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 8px solid var(--shiki-yellow);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .badge {
+            background-color: var(--shiki-yellow);
+            color: var(--shiki-blue);
+            display: inline-block;
+            padding: 5px 15px;
+            font-weight: bold;
+            border-radius: 50px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 0 rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .hero-sub {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* Smartbooksコラボセクション */
+        .collab-banner {
+            background-color: var(--shiki-red);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+            clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 90%);
+            margin: -30px 0 40px;
+        }
+
+        /* 特徴セクション */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            border: 2px solid var(--shiki-blue);
+            border-radius: 10px;
+            padding: 20px;
+            position: relative;
+        }
+
+        .feature-card h3 {
+            color: var(--shiki-blue);
+            border-bottom: 2px solid var(--shiki-yellow);
+            padding-bottom: 10px;
+        }
+
+        .category-tag {
+            background: var(--shiki-red);
+            color: white;
+            padding: 2px 8px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+        }
+
+        /* CTAボタン */
+        .cta-container {
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 20px 40px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: transform 0.2s;
+            margin: 10px;
+        }
+
+        .btn-amazon {
+            background-color: var(--shiki-yellow);
+            color: var(--shiki-blue);
+            border: 4px solid var(--shiki-blue);
+        }
+
+        .btn-smartbooks {
+            background-color: var(--shiki-blue);
+            color: var(--shiki-white);
+            border: 4px solid var(--shiki-yellow);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        /* 2026年版新着情報 */
+        .new-info {
+            background-color: #f0f4f8;
+            padding: 40px 20px;
+            border-radius: 15px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .btn { width: 90%; font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <div class="badge">15年連続売上No.1・シェア76%</div>
+        <h1>会社四季報 業界地図 2026年版<br>× Smartbooks</h1>
+        <p class="hero-sub">過去最多194業界を、いつでもどこでも「耳」と「目」で攻略する。</p>
+    </div>
+</header>
+
+<div class="collab-banner">
+    Smartbooks限定：音声要約版 配信決定！
+</div>
+
+<div class="container">
+    <section class="intro">
+        <h2 style="text-align:center; color:var(--shiki-blue);">ビジネス・投資・就活の「タイパ」を最大化</h2>
+        <p>累計280万部突破のバイブルがSmartbooksと完全連動。1000社超の時価総額データや、10年後の業界天気予想など、膨大な情報をAIがスマートに要約。移動中の5分が、専門家レベルのインプットに変わります。</p>
+    </section>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3><span class="category-tag">株式投資</span>銘柄発掘を加速</h3>
+            <p>1000社超の時価総額・騰落率・配当利回りを一気見。Smartbooksの音声解説で、注目企業の背景まで深く理解。</p>
+        </div>
+        <div class="feature-card">
+            <h3><span class="category-tag">就職・転職</span>業界研究の決定版</h3>
+            <p>志望業界の勢力図と再編史をサマリーで把握。面接直前の最終チェックに最適です。</p>
+        </div>
+        <div class="feature-card">
+            <h3><span class="category-tag">ビジネス</span>客先の動向を掴む</h3>
+            <p>急成長中の「データセンター」「IPビジネス」など、最新トピックを雑談ネタに。10年後の天気予想で未来を先取り。</p>
+        </div>
+    </div>
+
+    <div class="cta-container">
+        <a href="#" class="btn btn-smartbooks">Smartbooksで聴く</a>
+        <a href="#" class="btn btn-amazon">Amazonで購入する</a>
+    </div>
+
+    <section class="new-info">
+        <h3 style="color:var(--shiki-red);">2026年版のここがすごい！</h3>
+        <ul>
+            <li><strong>注目業界の追加：</strong> AIを支えるデータセンター、中国自動車、IPビジネス</li>
+            <li><strong>ニッチ・専門業界：</strong> ドローン、バーティカルSaaS、投資ファンド</li>
+            <li><strong>特別付録：</strong> 四季報オンライン「業界研究」サービス2ヶ月無料！</li>
+        </ul>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2025-2026 東洋経済新報社 / Smartbooks コラボレーション事務局</p>
+    <p>2025年8月23日 発売予定</p>
+</footer>
+
+</body>
+</html>
